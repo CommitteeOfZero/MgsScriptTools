@@ -379,6 +379,44 @@ flags:
     mescls: yes
     movie_01_27: yes
     return_labels: yes
+    multisystemmes: no
+    option_default_arg: no
+    stringid_16: no
+
+  chaos_child_windows:
+    cc_common: yes
+    game_cc: yes
+
+    new_bgmplay: yes
+    new_bgmstop: yes
+    new_createthread: no
+    new_loaddata: yes
+    new_memberwrite: yes
+    new_messetid: no
+    new_playmovie: yes
+    new_presence: yes
+    new_pressstart: no
+    new_resetflag: no
+    new_save: yes
+    new_scriptload: no
+    new_seplay: yes
+    new_setdic: yes
+    new_setevflag: yes
+    new_setflag: no
+    new_sseplay: no
+    new_titlemenu: yes
+    new_voicestop: yes
+    new_releasesurface: no
+    add_contents: yes
+    new_voiceplay: yes
+
+    achchktitle: yes
+    effyuge: no
+    bgrelease: yes
+    chaload: yes
+    mescls: yes
+    movie_01_27: yes
+    return_labels: yes
     multisystemmes: yes
     option_default_arg: no
     stringid_16: no
