@@ -58,6 +58,16 @@
   name: Calc_0A
   operands: [expr, expr, expr, expr, expr, expr]
   flags: [mescls, new_calc]
+  
+- pattern: 01 06 00
+  name: MesViewFlagSet
+  operands: [expr, expr]
+  flags: []
+
+- pattern: 01 06 01
+  name: MesViewFlagCheck
+  operands: [expr, expr, expr]
+  flags: []
 
 - pattern: 01 08 00
   name: MesSync_00
